@@ -2,9 +2,9 @@
   "domain": "email_inbox",
   "name": "Email Inbox (Gmail & Microsoft 365)",
   "version": "1.0.0",
-  "documentation": "https://github.com/yourusername/ha-email-inbox",
-  "issue_tracker": "https://github.com/yourusername/ha-email-inbox/issues",
-  "codeowners": ["@yourusername"],
+  "documentation": "https://github.com/marc50ca/ha-email-inbox",
+  "issue_tracker": "https://github.com/marc50ca/ha-email-inbox/issues",
+  "codeowners": ["@marc50ca"],
   "requirements": [
     "google-auth>=2.22.0",
     "google-auth-oauthlib>=1.0.0",
